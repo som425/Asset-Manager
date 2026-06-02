@@ -46,34 +46,40 @@
 }
 
 :root, .dark {
-  --background: 229 63% 5%;
-  --foreground: 0 0% 100%;
-  --border: 229 63% 15%;
-  --input: 229 63% 15%;
-  --ring: 182 100% 50%;
+  /* Lighter, less-saturated dark base — navy-slate instead of pitch black */
+  --background: 228 38% 10%;
+  --foreground: 210 30% 96%;
+  --border: 228 25% 22%;
+  --input: 228 25% 22%;
+  --ring: 188 70% 52%;
 
-  --primary: 182 100% 50%;
-  --primary-foreground: 229 63% 5%;
+  /* Softer cyan — less electric, more refined */
+  --primary: 188 72% 52%;
+  --primary-foreground: 228 38% 8%;
 
-  --secondary: 271 76% 53%;
+  /* Softer purple */
+  --secondary: 265 55% 58%;
   --secondary-foreground: 0 0% 100%;
 
-  --accent: 342 100% 50%;
+  /* Muted red accent */
+  --accent: 342 80% 52%;
   --accent-foreground: 0 0% 100%;
 
-  --destructive: 342 100% 50%;
+  --destructive: 342 80% 52%;
   --destructive-foreground: 0 0% 100%;
 
-  --muted: 229 63% 15%;
-  --muted-foreground: 217 100% 81%;
+  /* Elevated muted for better readability */
+  --muted: 228 28% 17%;
+  --muted-foreground: 215 35% 70%;
 
-  --card: 229 63% 7%;
-  --card-foreground: 0 0% 100%;
-  --card-border: 229 63% 15%;
+  /* Card slightly lighter than background for depth */
+  --card: 228 35% 13%;
+  --card-foreground: 210 25% 94%;
+  --card-border: 228 25% 22%;
 
-  --popover: 229 63% 5%;
-  --popover-foreground: 0 0% 100%;
-  --popover-border: 229 63% 15%;
+  --popover: 228 38% 10%;
+  --popover-foreground: 210 25% 94%;
+  --popover-border: 228 25% 22%;
 
   --radius: 0.25rem;
 }
@@ -83,23 +89,29 @@
     @apply border-border;
   }
   body {
-    @apply font-sans antialiased bg-background text-foreground;
+    @apply font-sans antialiased text-foreground;
+    background-color: hsl(var(--background));
+    /* Subtle radial gradient — lifts the page off pure black */
+    background-image:
+      radial-gradient(ellipse 120% 60% at 50% 0%, hsla(228, 50%, 18%, 0.7) 0%, transparent 70%),
+      radial-gradient(ellipse 80% 50% at 80% 100%, hsla(265, 50%, 18%, 0.35) 0%, transparent 60%);
   }
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-heading);
   }
 }
 
-/* Custom Cyberpunk utilities */
-.text-glow-cyan { text-shadow: 0 0 10px rgba(0,245,255,0.7), 0 0 20px rgba(0,245,255,0.5); }
-.text-glow-purple { text-shadow: 0 0 10px rgba(138,43,226,0.7), 0 0 20px rgba(138,43,226,0.5); }
-.text-glow-red { text-shadow: 0 0 10px rgba(255,0,76,0.7), 0 0 20px rgba(255,0,76,0.5); }
+/* Custom Cyberpunk utilities — glow intensity reduced ~45% */
+.text-glow-cyan   { text-shadow: 0 0 8px rgba(32,210,230,0.38), 0 0 18px rgba(32,210,230,0.22); }
+.text-glow-purple { text-shadow: 0 0 8px rgba(150,90,220,0.38), 0 0 18px rgba(150,90,220,0.22); }
+.text-glow-red    { text-shadow: 0 0 8px rgba(255,60,100,0.38), 0 0 18px rgba(255,60,100,0.22); }
 
+/* Lighter, more elegant grid */
 .bg-grid-cyber {
   background-size: 50px 50px;
-  background-image: 
-    linear-gradient(to right, rgba(0, 245, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(0, 245, 255, 0.05) 1px, transparent 1px);
+  background-image:
+    linear-gradient(to right, rgba(32, 210, 230, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(32, 210, 230, 0.03) 1px, transparent 1px);
 }
 
 .bg-cyber-scanline {
@@ -107,10 +119,18 @@
     to bottom,
     rgba(255,255,255,0),
     rgba(255,255,255,0) 50%,
-    rgba(0,0,0,0.2) 50%,
-    rgba(0,0,0,0.2)
+    rgba(0,0,0,0.12) 50%,
+    rgba(0,0,0,0.12)
   );
   background-size: 100% 4px;
+}
+
+/* Glassmorphism helper — cleaner, more transparent */
+.glass-card {
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.07);
 }
 
 @keyframes glitch {

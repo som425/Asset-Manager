@@ -1,0 +1,197 @@
+Create a **FINAL production-ready responsive multi-section landing page** for **IIT Bombay Techfest** based on a **Cyborg / Cyberpunk / AI futuristic theme**.
+
+Tech Stack:
+
+* React + Vite
+* Tailwind CSS
+* Framer Motion
+* Lucide Icons
+
+IMPORTANT:
+Generate a **complete polished final version**, not a basic demo.
+
+Requirements:
+
+* Fully responsive for **mobile, tablet, laptop, desktop**
+* Premium modern UI/UX
+* Creative futuristic cyberpunk styling
+* Smooth animations
+* Clean reusable component structure
+* Dark neon design
+* Fast loading and optimized code
+* No placeholder layout — make it visually complete.
+
+Design Style:
+Mix of:
+
+* Cyberpunk 2077
+* Iron Man HUD interface
+* AI Operating System
+* Futuristic hologram dashboard
+* IIT Bombay Techfest innovation aesthetic
+
+Color Theme:
+Background: #050816
+Neon Cyan: #00F5FF
+Purple Glow: #8A2BE2
+Accent Red: #FF004C
+Text: White / Soft Blue
+
+Build these FULL sections:
+
+1. Responsive Navbar
+
+* Transparent navbar
+* Futuristic glowing logo
+* Home, About, Features, Innovation, Contact
+* Smooth scroll navigation
+* Mobile hamburger menu
+* Blur/glass effect
+
+2. Hero Section
+   Large immersive hero section.
+
+Add:
+
+* Animated cyborg / hologram visual
+* Huge glowing headline:
+  “AWAKEN THE FUTURE”
+* Subtitle about AI, robotics, cybernetics.
+* Two CTA buttons:
+  "ENTER SYSTEM"
+  "EXPLORE TECH"
+
+Include:
+
+* animated background grid
+* moving particles
+* glow effects
+* text reveal animations
+
+3. About Section
+   Explain the cyber evolution concept.
+
+Add:
+
+* split layout
+* futuristic image area
+* animated content cards
+* modern typography
+
+4. Feature / Capabilities Section
+   Create premium feature cards with hover animation.
+
+Cards:
+
+* Neural Intelligence
+* Cyber Vision
+* Adaptive Robotics
+* Quantum Processing
+* Human Augmentation
+* AI Security Matrix
+
+Each card:
+
+* glowing border
+* glassmorphism
+* icon
+* hover lift effect
+* animation
+
+5. Innovation Showcase Section
+   Showcase futuristic technologies:
+
+AI Systems
+Space Tech
+Robotics
+Brain-Machine Interfaces
+Cyber Defense
+Smart Automation
+
+Use responsive grid layout.
+
+6. Interactive AI Dashboard Section
+
+Create a futuristic control panel.
+
+Include:
+
+* Neural Sync percentage
+* Power Core
+* Energy Analysis
+* System Stability
+* Threat Scanner
+* Animated progress bars
+* Live status indicators
+
+HUD-style visuals.
+
+7. Timeline / Evolution Section
+
+Create responsive timeline:
+
+Human
+↓
+AI Assistance
+↓
+Neural Integration
+↓
+Cybernetic Intelligence
+↓
+Post-Human Future
+
+Animated timeline with glowing connectors.
+
+8. Statistics Section
+
+Animated counters:
+100K+ Neural Connections
+250+ AI Modules
+99.9% System Efficiency
+24/7 Quantum Processing
+
+9. Testimonials / Future Labs Section
+
+Create futuristic user/testimonial cards.
+
+10. Final CTA Section
+
+Large cinematic section.
+
+Text:
+“INITIATE THE NEXT EVOLUTION”
+
+Button:
+“JOIN TECHFEST”
+
+11. Responsive Footer
+
+Include:
+navigation links
+social icons
+copyright
+glowing divider
+
+Advanced Effects:
+
+* Framer Motion animations
+* Scroll reveal animations
+* Cursor glow effect
+* Neon hover effects
+* Animated background gradients
+* Floating UI elements
+* Smooth transitions
+* Loading screen: “BOOTING CYBER SYSTEM…”
+
+Code Requirements:
+
+* Organize into reusable React components
+* Use Tailwind only
+* Clean folder structure
+* Maintainable code
+* Professional spacing and typography
+* Excellent mobile responsiveness
+* Final polished appearance
+
+Goal:
+Generate a visually impressive, premium, futuristic landing page worthy of an **IIT Bombay Techfest showcase project**.

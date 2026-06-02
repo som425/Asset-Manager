@@ -26,7 +26,7 @@ export default function FinalCTA() {
             Join thousands of innovators at Asia's largest science and technology festival. The system is waiting for your input.
           </p>
 
-          <button className="relative px-12 py-5 bg-transparent border-2 border-primary text-primary font-heading font-bold uppercase tracking-widest text-lg group overflow-hidden">
+          <a href="https://techfest.org/" target="_blank" rel="noopener noreferrer" className="relative inline-block px-12 py-5 bg-transparent border-2 border-primary text-primary font-heading font-bold uppercase tracking-widest text-lg group overflow-hidden">
             {/* Glow pulse effect */}
             <div className="absolute inset-0 bg-primary opacity-0 group-hover:opacity-20 transition-opacity duration-300" />
             <div className="absolute inset-0 shadow-[0_0_20px_rgba(0,245,255,0)] group-hover:shadow-[0_0_40px_rgba(0,245,255,0.8)] transition-shadow duration-300" />
@@ -35,7 +35,7 @@ export default function FinalCTA() {
             <div className="absolute top-0 left-[-100%] w-full h-full bg-gradient-to-r from-transparent via-white/30 to-transparent skew-x-[-45deg] group-hover:animate-[scan_1.5s_ease-in-out_infinite]" />
             
             <span className="relative z-10 text-glow-cyan">JOIN TECHFEST</span>
-          </button>
+          </a>
         </motion.div>
       </div>
 

@@ -1,7 +1,8 @@
-import React, { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import LoadingScreen from "@/components/sections/loading-screen";
 import Navbar from "@/components/sections/navbar";
 import Hero from "@/components/sections/hero";
+import HeroFloaters from "@/components/sections/hero-floaters";
 import About from "@/components/sections/about";
 import Features from "@/components/sections/features";
 import Innovation from "@/components/sections/innovation";
@@ -30,10 +31,13 @@ export default function LandingPage() {
   }
 
   return (
-    <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
+    <div className="min-h-screen bg-background text-foreground overflow-x-hidden relative">
       <Navbar />
       <main>
-        <Hero />
+        <div className="relative">
+          <HeroFloaters />
+          <Hero />
+        </div>
         <About />
         <Features />
         <Innovation />

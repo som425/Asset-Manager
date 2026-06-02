@@ -9,10 +9,10 @@ export default function About() {
         
         {/* Left Visual - Abstract Circuit */}
         <motion.div 
-          initial={{ opacity: 0, x: -50 }}
+          initial={{ opacity: 0, x: -100 }}
           whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
           className="relative h-[500px] bg-card/50 border border-border rounded-lg overflow-hidden flex items-center justify-center"
         >
           {/* Subtle grid and overlay */}
@@ -36,7 +36,13 @@ export default function About() {
         </motion.div>
 
         {/* Right Content */}
-        <div className="space-y-8">
+        <motion.div 
+          initial={{ opacity: 0, x: 100 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+          className="space-y-8"
+        >
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -67,10 +73,10 @@ export default function About() {
             ].map((stat, index) => (
               <motion.div
                 key={index}
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: 0.3 + index * 0.1 }}
+                initial={{ opacity: 0, y: 50, scale: 0.9 }}
+                whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                viewport={{ once: true, margin: '-80px' }}
+                transition={{ duration: 0.5, delay: 0.2 + index * 0.08, ease: "easeOut" }}
                 className="p-4 bg-card border border-border rounded-md group hover:border-primary transition-colors relative overflow-hidden"
               >
                 <div className="absolute top-0 left-0 w-1 h-full bg-secondary group-hover:bg-primary transition-colors" />
@@ -80,7 +86,7 @@ export default function About() {
               </motion.div>
             ))}
           </div>
-        </div>
+        </motion.div>
 
       </div>
     </section>

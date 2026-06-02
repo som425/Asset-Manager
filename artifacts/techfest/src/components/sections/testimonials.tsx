@@ -24,7 +24,13 @@ const QUOTES = [
 
 export default function Testimonials() {
   return (
-    <section className="py-24 bg-card/10 relative">
+    <motion.section 
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: '-80px' }}
+      transition={{ duration: 0.8, ease: "easeOut" }}
+      className="py-24 bg-card/10 relative"
+    >
       <div className="container mx-auto px-6">
         <div className="mb-16">
           <h2 className="text-sm font-mono text-secondary tracking-[0.3em] uppercase mb-2">Subjective Analysis</h2>
@@ -37,10 +43,10 @@ export default function Testimonials() {
           {QUOTES.map((item, idx) => (
             <motion.div
               key={idx}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: idx * 0.2 }}
+              viewport={{ once: true, margin: '-80px' }}
+              transition={{ duration: 0.6, delay: idx * 0.08, ease: "easeOut" }}
               className="p-8 bg-background/50 backdrop-blur-md border border-primary/20 rounded-sm relative group hover:border-primary/60 transition-colors"
             >
               {/* Cyan corner accent */}
@@ -63,6 +69,6 @@ export default function Testimonials() {
           ))}
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }

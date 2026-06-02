@@ -42,16 +42,17 @@ const FEATURES = [
 ];
 
 const containerVariants = {
-  hidden: { opacity: 0 },
+  hidden: { opacity: 0, y: 50 },
   visible: {
     opacity: 1,
-    transition: { staggerChildren: 0.1 }
+    y: 0,
+    transition: { staggerChildren: 0.08, duration: 0.6, ease: "easeOut" }
   }
 };
 
 const itemVariants = {
-  hidden: { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.5 } }
+  hidden: { opacity: 0, y: 50, rotateX: 20 },
+  visible: { opacity: 1, y: 0, rotateX: 0, transition: { duration: 0.6, ease: "easeOut" } }
 };
 
 export default function Features() {
@@ -71,8 +72,8 @@ export default function Features() {
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
+          viewport={{ once: true, margin: "-80px" }}
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 perspective-[1000px]"
         >
           {FEATURES.map((feature, idx) => {
             const isPrimary = feature.color === 'primary';

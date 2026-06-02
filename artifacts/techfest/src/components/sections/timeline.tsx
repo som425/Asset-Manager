@@ -11,7 +11,14 @@ const TIMELINE = [
 
 export default function Timeline() {
   return (
-    <section id="timeline" className="py-24 bg-background relative">
+    <motion.section 
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: '-80px' }}
+      transition={{ duration: 0.8, ease: "easeOut" }}
+      id="timeline" 
+      className="py-24 bg-background relative"
+    >
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-heading font-bold uppercase tracking-wide">
@@ -52,10 +59,10 @@ export default function Timeline() {
 
                   {/* Content Box */}
                   <motion.div 
-                    initial={{ opacity: 0, x: isEven ? 50 : -50 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.5, delay: idx * 0.2 }}
+                    initial={{ opacity: 0, x: isEven ? 50 : -50, y: 20 }}
+                    whileInView={{ opacity: 1, x: 0, y: 0 }}
+                    viewport={{ once: true, margin: '-80px' }}
+                    transition={{ duration: 0.6, delay: idx * 0.08, ease: "easeOut" }}
                     className={`ml-12 md:ml-0 md:w-1/2 ${isEven ? 'md:pl-12' : 'md:pr-12 md:text-right'}`}
                   >
                     <div className="p-6 bg-card border border-border rounded-lg hover:border-primary/50 transition-colors">
@@ -71,6 +78,6 @@ export default function Timeline() {
           </div>
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }

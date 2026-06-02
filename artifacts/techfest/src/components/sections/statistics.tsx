@@ -38,7 +38,13 @@ function Counter({ end, suffix }: { end: number, suffix: string }) {
 
 export default function Statistics() {
   return (
-    <section className="py-20 relative bg-background border-y border-primary/20 overflow-hidden">
+    <motion.section 
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: '-80px' }}
+      transition={{ duration: 0.8, ease: "easeOut" }}
+      className="py-20 relative bg-background border-y border-primary/20 overflow-hidden"
+    >
       {/* Background grid */}
       <div className="absolute inset-0 bg-grid-cyber opacity-10" />
       
@@ -47,10 +53,10 @@ export default function Statistics() {
           {STATS.map((stat, idx) => (
             <motion.div 
               key={idx}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: idx * 0.1 }}
+              viewport={{ once: true, margin: '-80px' }}
+              transition={{ duration: 0.6, delay: idx * 0.08, ease: "easeOut" }}
               className="text-center px-4"
             >
               <div className="text-3xl md:text-5xl font-heading font-bold text-white text-glow-cyan mb-2">
@@ -63,6 +69,6 @@ export default function Statistics() {
           ))}
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }

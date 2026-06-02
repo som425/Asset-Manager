@@ -1,0 +1,91 @@
+Enhance the existing cyborg landing page with **advanced immersive animations, floating objects, and an interactive animated cyber character**.
+
+Add a **main futuristic cyborg/AI character** in the Hero section.
+
+Character behavior:
+
+1. Pointer Interaction:
+
+* Character should subtly follow mouse movement.
+* Head, eyes, hologram visor, or upper body react to cursor position.
+* Use smooth interpolation (not instant movement).
+* Create depth/parallax effect.
+
+2. Scroll Interaction:
+
+* Character should animate while scrolling.
+* Different sections trigger different poses/states.
+* Idle → Scan Mode → Combat Mode → Evolution Mode.
+* Character slightly rotates, moves, or changes expression based on scroll progress.
+
+3. Floating Environment Objects:
+   Add animated floating cyber objects across the page:
+
+* Holographic cubes
+* Neon rings
+* Floating AI chips
+* Energy particles
+* Digital shards
+* Cyber spheres
+* Circuit fragments
+* HUD interface elements
+
+Behavior:
+
+* Slow floating animation.
+* Independent motion.
+* Rotation animation.
+* Random subtle movement.
+* Depth/parallax effect.
+* Objects react slightly to pointer movement.
+
+4. Background Motion Effects:
+   Create immersive animated environment.
+
+Include:
+
+* moving particle system
+* animated grid floor
+* scanning light beams
+* glowing energy waves
+* holographic pulse effects
+* digital rain effect
+
+5. Scroll-Based Cinematic Animations:
+
+While scrolling:
+
+* Hero character enters scene.
+* Objects move in 3D space.
+* Sections reveal with stagger animations.
+* Background layers move at different speeds.
+* Use cinematic transitions between sections.
+
+6. Mouse Physics Feel:
+   Create premium interaction quality.
+
+Add:
+
+* smooth easing
+* inertia movement
+* hover magnetic effects
+* soft trailing motion
+
+7. Technical Implementation:
+   Use:
+
+* Framer Motion
+* GSAP ScrollTrigger
+* React hooks
+* CSS transforms
+* requestAnimationFrame
+* parallax calculations
+
+8. Performance Optimization:
+
+* Keep animations smooth (60 FPS).
+* Mobile-friendly fallback animations.
+* Optimize transforms and motion calculations.
+
+Goal:
+Make the website feel like a **living futuristic cyber world** where the character, environment, floating objects, and interface dynamically react to **mouse movement + scrolling**, similar to premium product launch websites, gaming trailers, and cyberpunk experiences.

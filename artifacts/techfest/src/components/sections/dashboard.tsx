@@ -12,7 +12,14 @@ const METRICS = [
 
 export default function Dashboard() {
   return (
-    <section id="dashboard" className="py-24 bg-card/20 relative">
+    <motion.section 
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: '-80px' }}
+      transition={{ duration: 0.8, ease: "easeOut" }}
+      id="dashboard" 
+      className="py-24 bg-card/20 relative"
+    >
       <div className="container mx-auto px-6 max-w-5xl">
         
         {/* HUD Container */}
@@ -74,6 +81,6 @@ export default function Dashboard() {
 
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }

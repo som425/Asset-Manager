@@ -3,17 +3,23 @@ import { motion } from 'framer-motion';
 
 export default function FinalCTA() {
   return (
-    <section className="py-32 relative overflow-hidden bg-background flex items-center justify-center text-center">
+    <motion.section 
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: '-80px' }}
+      transition={{ duration: 0.8, ease: "easeOut" }}
+      className="py-32 relative overflow-hidden bg-background flex items-center justify-center text-center"
+    >
       {/* Deep glow background */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,245,255,0.1)_0%,transparent_70%)]" />
       <div className="absolute inset-0 bg-cyber-scanline opacity-20 pointer-events-none" />
 
       <div className="container mx-auto px-6 relative z-10">
         <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
+          initial={{ opacity: 0, scale: 0.95, y: 20 }}
+          whileInView={{ opacity: 1, scale: 1, y: 0 }}
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.6, delay: 0.1, ease: "easeOut" }}
         >
           <h2 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold uppercase tracking-tighter mb-6">
             Initiate The Next <br className="hidden md:block" />
@@ -45,6 +51,6 @@ export default function FinalCTA() {
           100% { left: 200%; }
         }
       `}} />
-    </section>
+    </motion.section>
   );
 }
